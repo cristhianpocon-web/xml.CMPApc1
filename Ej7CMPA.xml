@@ -1,0 +1,8 @@
+<!---TIPOS DE DATOS-->
+<usuario>
+
+    <id>1</id>
+    <nombre>Cristhian Pocon</nombre>
+    <email>cristhianpocon@emilianisomascos.edu.gt</email>
+    <activo>true</activo>
+</usuario>

@@ -1,0 +1,11 @@
+<!---DOCUMENTACION-->
+<documento>
+    <encabezado>Guia de Instalacion</encabezado>
+    <parrafo>Este es un parrafo de ejemplo
+    que explica un paso del proceso .</parrafo>
+    <lista numerada="si">
+        <item>Paso 1: Conectar el equipo .</item>
+        <item>Paso 2: Configurar la red .</item>
+        <item>Paso 3: Verificar la conexión .</item>
+    </lista>
+</documento>

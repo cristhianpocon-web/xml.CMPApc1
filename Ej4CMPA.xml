@@ -1,0 +1,14 @@
+<!---TRANSFERENCIA DE DATOS-->
+<factura>
+
+    <fecha>13/08/2026</fecha>
+
+    <cliente>
+
+        <nombre>Cristhian Pocon</nombre>
+        <id>CLT-18</id>
+
+    </cliente>
+
+    <total>1250.00</total>
+</factura>

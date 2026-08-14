@@ -1,0 +1,11 @@
+<!---LIBRERIA XML-->
+<categoría nombre="Tecnología"> <!--eLEMENTO CATEGORIACON ATRIBUTO NOMBRE-->
+
+    <libro titulo="Learning Amazon Web Services"  
+            autor="Cristhian Pocon"> <!---ELEMENTO LIBRO AON ATRIBUTOS TITULO Y AUTOR-->
+
+        <precio>20 USD</precio> <!---ELEMENTO PRECIO COMO ELEMENTO INDEPENDIENTE DENTRO DEL LIBRO-->
+
+    </libro>
+
+</categoría>
